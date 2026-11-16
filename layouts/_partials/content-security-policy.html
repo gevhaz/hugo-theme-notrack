@@ -1,0 +1,18 @@
+{{- /* Renders a <meta> with a Content Security Policy that allows only the
+       site's own content and the sources in params.csp of the site and the
+       page, or nothing if params.csp of the site is false. */ -}}
+{{- if ne site.Params.csp false -}}
+    {{- /* 'unsafe-inline' allows inline styles and scripts, which Hugo's
+           tables and highlighted code and the theme's gallery need, and data:
+           allows files embedded in the page as data: URLs. */ -}}
+    {{- $own := slice "'self'" "'unsafe-inline'" "data:" -}}
+    {{- $policy := dict "default-src" $own -}}
+    {{- /* An added directive starts from the same sources, since it replaces
+           the fallback to default-src. */ -}}
+    {{- range slice site.Params.csp .Params.csp -}}
+        {{- range $directive, $sources := . -}}
+            {{- $policy = merge $policy (dict $directive (index $policy $directive | default $own | append $sources)) -}}
+        {{- end -}}
+    {{- end }}
+    <meta http-equiv="Content-Security-Policy" content="{{ range $directive, $sources := $policy }}{{ $directive }} {{ delimit $sources " " }}; {{ end }}">
+{{- end -}}
