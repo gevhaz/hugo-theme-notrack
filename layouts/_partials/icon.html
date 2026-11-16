@@ -1,0 +1,9 @@
+{{- /* Renders assets/icons/<name>.svg inline, hidden from screen readers,
+       or fails the build if there is no such file, e.g.
+       {{ partial "icon.html" "github" }} */ -}}
+{{- with resources.Get (printf "icons/%s.svg" .) -}}
+    {{- /* A trailing line break would show as a space after the icon */ -}}
+    {{- replace (strings.TrimSpace .Content) "<svg " `<svg class="icon" aria-hidden="true" ` 1 | safeHTML -}}
+{{- else -}}
+    {{- errorf "notrack: there is no icon %q. It would be the file assets/icons/%s.svg in the theme or in your site." . . -}}
+{{- end -}}
