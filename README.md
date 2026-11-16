@@ -251,6 +251,7 @@ For the blog, you may also be interested in:
 - [How to create tags and categories
   pages](#how-to-create-tags-and-categories-pages)
 - [How to create an archive page](#how-to-create-an-archive-page)
+- [How to let readers reply to posts](#how-to-let-readers-reply-to-posts)
 
 #### How to add an About Me page
 
@@ -816,6 +817,23 @@ If you have set `mastodon` under `[params.social]`, Mastodon can also show your
 account as the author in the preview. For that, add the domain of your site,
 e.g. `example.org`, to the list of websites you write for in your Mastodon
 account's settings, under "Author attribution".
+
+#### How to let readers reply to posts
+
+If you want to encourage readers to talk to you about your posts, you can add a
+"Reply by email" link at the bottom of all posts. In `hugo.toml`:
+
+```toml
+[params]
+replyByEmail = true
+
+[params.author]
+name = '<Your name>'
+email = '<Your email address>'
+```
+
+To leave the link out of a single post, set `replyByEmail = false` under
+`[params]` in its front matter.
 
 #### How to disable or customize home page blog summary
 

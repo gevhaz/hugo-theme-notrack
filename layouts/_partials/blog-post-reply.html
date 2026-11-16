@@ -1,0 +1,15 @@
+{{- /* Renders a link that starts an email about the post to
+       params.author.email if replyByEmail is set, and fails the build if
+       there is no address. */ -}}
+{{- if .Param "replyByEmail" -}}
+    {{- $email := "" -}}
+    {{- with site.Params.author -}}
+        {{- if reflect.IsMap . }}{{ $email = .email }}{{ end -}}
+    {{- end -}}
+    {{- if not $email -}}
+        {{- errorf "notrack: params.replyByEmail needs an address to reply to in params.author.email" -}}
+    {{- end -}}
+    {{- /* urlquery writes a space as "+", which email programs show as is */ -}}
+    {{- $subject := replace (printf "Re: %s" .Title | urlquery) "+" "%20" }}
+<p class="blog-post-reply"><a href="{{ printf "mailto:%s?subject=%s" $email $subject | safeURL }}">{{ i18n "replyByEmail" | default "Reply by email" }}</a></p>
+{{- end -}}

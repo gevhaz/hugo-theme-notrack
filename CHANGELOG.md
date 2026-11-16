@@ -16,6 +16,8 @@
 - Pages have Open Graph tags, so that a link to them shows a title, a
   description and an image in chat apps and on social networks. See "How to
   choose what links to your pages look like" in the README.
+- A post can end with a link that starts an email to you about it. See "How
+  to let readers reply to posts" in the README.
 
 ### Breaking
 

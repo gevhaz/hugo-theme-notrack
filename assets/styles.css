@@ -475,6 +475,11 @@ em.taxonomy-emph {
     & .figure-title { font-size: 1.1em; }
 }
 
+.blog-post-reply {
+    margin: 2em 0 0 1em;
+    font-size: 0.8em;
+}
+
 .taxonomy-links ul {
         list-style-type: none;
         display: flex;
