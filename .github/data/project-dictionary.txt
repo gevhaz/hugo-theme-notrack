@@ -3,6 +3,7 @@ Axel
 Bluesky
 Bridgy
 CDNs
+CSP
 Changelog
 Codeberg
 Disqus

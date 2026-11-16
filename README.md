@@ -2,7 +2,8 @@
 
 Notrack is an original, minimal theme with a focus on self-sufficiency and
 decentralization. By default, Notrack does not rely on any third parties to
-serve your website.
+serve your website, and your visitors' browsers [load nothing from other
+sites](#how-to-load-content-from-other-sites) unless you allow it.
 
 Notrack also tries to be accessible. Each part of a page is marked up with the
 HTML element that says what it is, so that screen readers can describe the page
@@ -745,6 +746,33 @@ picture come from the
 [microformats2](https://microformats.org/wiki/microformats2) in your pages:
 class names that mark the name and logo in the header as the author, and posts
 as entries. Other IndieWeb tools read them too.
+
+#### How to load content from other sites
+
+All pages have a CSP ([Content Security
+Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)) on by
+default, set in a `<meta>` in the head. By default, only content served from
+your site is allowed. That is the point of this theme, no third parties sneaking
+into your page without you noticing. If you actually intend to load third-party
+content, add it to the front matter of the page like this:
+
+```toml
+[params.csp]
+img-src = ['https://upload.wikimedia.org']
+frame-src = ['https://video.example.org']
+```
+
+The keys are the
+[directives](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy#fetch_directives)
+of a Content Security Policy, e.g. `img-src` for images, `media-src` for sound
+and video, `frame-src` for pages shown inside the page, such as video players,
+and `script-src` for scripts. If something is missing from a page, the console
+of your browser, which opens with F12, says what was refused and which
+directive it belongs to.
+
+To allow something on every page, put it under `[params.csp]` in your
+`hugo.toml` instead. To leave out the policy altogether, set `csp = false` under
+`[params]`.
 
 #### How to disable or customize home page blog summary
 
