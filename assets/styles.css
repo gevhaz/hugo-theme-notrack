@@ -622,6 +622,14 @@ em.taxonomy-emph {
 
 /* CONTACT */
 
+/* One width for all icons, so that the text after them lines up */
+.icon {
+    height: 1em;
+    width: 1.25em;
+    vertical-align: -0.125em;
+    fill: currentColor;
+}
+
 #contactinformation {
     display: flex;
     flex-direction: row;
@@ -650,7 +658,7 @@ em.taxonomy-emph {
                 font-size: 1em;
                 font-family: FreeSans, sans-serif;
 
-                & i {
+                & .icon {
                     font-size: 2em;
                     vertical-align: middle;
                 }
@@ -678,7 +686,7 @@ em.taxonomy-emph {
         margin: auto;
     }
 
-    & i {
+    & .icon {
         padding-right: 0.3em;
     }
 

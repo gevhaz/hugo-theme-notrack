@@ -36,6 +36,7 @@ PyPI
 README
 RSS
 SIL
+SVG
 URW
 Vimeo
 YouTube
@@ -62,5 +63,6 @@ pixelated
 shortcode
 shortcodes
 strikethrough
+stylesheet
 subdirectory
 tos
