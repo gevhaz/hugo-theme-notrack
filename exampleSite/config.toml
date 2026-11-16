@@ -18,6 +18,9 @@ mainSections = ["blog"]  # Section name of your blog (folder name)
 blogLatestHeading = "My writing"  # Heading above blog summary
 nBlogLatest = 4  # Number of blog post in summary
 
+# A "Reply by email" link below each post
+replyByEmail = true
+
 [params.author]
 name = "Hugo de Groot"
 email = "hugo@example.org"
