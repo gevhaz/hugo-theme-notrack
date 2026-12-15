@@ -20,6 +20,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {{- /* Hugo's Open Graph tags, for link previews */}}
     {{ partial "opengraph.html" . }}
+    {{- /* Lets Mastodon name the author's account in link previews */}}
+    {{- with site.Params.social.mastodon }}
+    <meta name="fediverse:creator" content="{{ . }}">
+    {{- end }}
     {{ range .AlternativeOutputFormats -}}
         {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}
