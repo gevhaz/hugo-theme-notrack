@@ -1,5 +1,7 @@
 personal_ws-1.1 en 1000 utf-8
 Axel
+Bluesky
+Bridgy
 CDNs
 Changelog
 Codeberg
@@ -17,6 +19,7 @@ Gopherfest
 GraphicsMagick
 Helvetica
 Hollandish
+IndieWeb
 Lemmy
 LoveIt
 Misskey
@@ -51,6 +54,7 @@ ipsum
 kbd
 localhost
 lorem
+microformats
 monospace
 pensionary
 pixelated
