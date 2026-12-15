@@ -1,7 +1,7 @@
 {{ define "main" }}
-<main>
+<main class="h-feed">
 
-    <h1 class="page-title">{{ .Title }}</h1>
+    <h1 class="page-title p-name">{{ .Title }}</h1>
 
     {{ if default true .Site.Params.showTaxonomyLinks }}
     <div class="taxonomy-links">

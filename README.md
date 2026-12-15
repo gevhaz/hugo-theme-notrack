@@ -726,6 +726,26 @@ footer = """\
 This will add a HTML <footer> element with a <span> element with your text in
 it.
 
+#### How to let people follow your blog from Mastodon and Bluesky
+
+[Bridgy Fed](https://github.com/snarfed/bridgy-fed) is a service that makes
+a website an account in the fediverse, e.g. on Mastodon, and on Bluesky.
+People there can follow `@yourdomain.com@yourdomain.com` or
+`yourdomain.com.web.brid.gy` to see your new posts, and their replies show up
+on your user page at Bridgy Fed. To start, enter your site's address on its
+home page.
+
+Bridgy Fed fetches your site and posts copies elsewhere; nothing on your pages
+loads from it. It was started by Ryan Barrett and is run by A New Social, a
+non-profit. Its code is open source. Turning the bridge off deletes the
+account and disconnects its followers.
+
+Bridgy Fed reads new posts from the theme's RSS feed. The account's name and
+picture come from the
+[microformats2](https://microformats.org/wiki/microformats2) in your pages:
+class names that mark the name and logo in the header as the author, and posts
+as entries. Other IndieWeb tools read them too.
+
 #### How to disable or customize home page blog summary
 
 By default, the theme provides summaries of the three latest blog posts on the
