@@ -1,5 +1,6 @@
 ---
 title: ""
+description: "The personal page of Hugo Grotius, Dutch lawyer and diplomat."
 date: 2020-06-01T16:16:24+02:00
 draft: false
 menu:

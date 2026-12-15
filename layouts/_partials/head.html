@@ -18,6 +18,8 @@
     {{ end }}
     <meta name="author" content="{{ partial "author-name.html" . }}">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {{- /* Hugo's Open Graph tags, for link previews */}}
+    {{ partial "opengraph.html" . }}
     {{ range .AlternativeOutputFormats -}}
         {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}

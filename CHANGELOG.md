@@ -13,6 +13,9 @@
   parts it uses. See "Fonts" in the README.
 - Every page has a Content Security Policy, so that your visitors' browsers
   load nothing from other sites unless you allow it.
+- Pages have Open Graph tags, so that a link to them shows a title, a
+  description and an image in chat apps and on social networks. See "How to
+  choose what links to your pages look like" in the README.
 
 ### Breaking
 
