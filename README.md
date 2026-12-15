@@ -812,6 +812,11 @@ The image is the first one of these that exists:
 
 Without an image, the preview has only text.
 
+If you have set `mastodon` under `[params.social]`, Mastodon can also show your
+account as the author in the preview. For that, add the domain of your site,
+e.g. `example.org`, to the list of websites you write for in your Mastodon
+account's settings, under "Author attribution".
+
 #### How to disable or customize home page blog summary
 
 By default, the theme provides summaries of the three latest blog posts on the
