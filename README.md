@@ -776,6 +776,42 @@ To allow something on every page, put it under `[params.csp]` in your
 `hugo.toml` instead. To leave out the policy altogether, set `csp = false` under
 `[params]`.
 
+#### How to choose what links to your pages look like
+
+When a link to one of your pages is shared in a chat app or on a social
+network, the app shows a preview with the page's title, a description and an
+image, taken from [Open Graph](https://ogp.me/) tags that Hugo makes from your
+pages.
+
+The description is the `description` in the front matter of the page, or else
+the start of its text. Set one on your home page, which may otherwise start
+with the caption of an image:
+
+```toml
++++
+title = ''
+description = 'The personal page of <your name>, a <what you do>.'
++++
+```
+
+The image is the first one of these that exists:
+
+- The `images` in the front matter of the page, e.g.
+  `images = ['img/cover.jpg']`.
+- An image in the page's [page
+  bundle](https://gohugo.io/content-management/page-bundles/) whose file name
+  contains `feature`, `cover` or `thumbnail`.
+- The first of `images` under `[params]` in your `hugo.toml`, which is the
+  image for every page that has none of its own. Your logo or a photo of
+  yourself is a good choice:
+
+  ```toml
+  [params]
+  images = ['<path to an image in your static/ folder>']
+  ```
+
+Without an image, the preview has only text.
+
 #### How to disable or customize home page blog summary
 
 By default, the theme provides summaries of the three latest blog posts on the
