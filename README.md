@@ -712,6 +712,21 @@ italic faces.
 }
 ```
 
+To set the site in other fonts, change `--serif-font`, which is for text, and
+`--sans-font`, which is for headings, the navigation bar and labels, in
+`assets/css/userstyles.css`:
+
+```css
+:root {
+    --serif-font: Georgia, serif;
+    --sans-font: "Helvetica Neue", Arial, sans-serif;
+}
+```
+
+The fonts have to be installed on the visitor's device or served by your site,
+because the Content Security Policy keeps browsers from loading fonts from
+other sites, e.g. Google Fonts. See "How to load content from other sites".
+
 ### Other site configuration
 
 #### How to set a footer
