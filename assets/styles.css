@@ -121,10 +121,14 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--heading-gray);
 }
 
-p, li {
+p, li, dt, dd {
     color: var(--text-color);
     font-family: FreeSerif, serif;
     text-align: justify;
+}
+
+dt {
+    font-weight: bold;
 }
 
 strong {
