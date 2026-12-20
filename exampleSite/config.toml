@@ -21,6 +21,9 @@ nBlogLatest = 4  # Number of blog post in summary
 # A "Reply by email" link below each post
 replyByEmail = true
 
+# Text at the bottom of every page
+footer = "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License."
+
 [params.author]
 name = "Hugo de Groot"
 email = "hugo@example.org"
