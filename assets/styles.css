@@ -16,6 +16,10 @@
     --code-background: #f3f3f3;
     --codeblock-background: #f6f8fa;
 
+    /* Fonts */
+    --serif-font: FreeSerif, serif;
+    --sans-font: FreeSans, sans-serif;
+
     /* Font-Size */
     --base-font-size: 1.1em;
 
@@ -61,7 +65,7 @@ body {
     overflow-y: scroll;
     font-size: calc(var(--base-font-size) * 1.1);
     line-height: calc(var(--base-line-height) * 1.1);
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     /* Lets #content grow, so that the footer is at the bottom of the
        window on a page shorter than it */
     display: flex;
@@ -123,7 +127,7 @@ a {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
     font-weight: bold;
     font-style: normal;
     color: var(--heading-gray);
@@ -131,7 +135,7 @@ h1, h2, h3, h4, h5, h6 {
 
 p, li, dt, dd {
     color: var(--text-color);
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     text-align: justify;
 }
 
@@ -165,18 +169,18 @@ pre {
 }
 
 th {
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     font-weight: bold;
     color: var(--text-color);
 }
 
 td {
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     color: var(--text-color);
 }
 
 .footnotes ol li {
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     font-size: 0.8em;
 }
 
@@ -255,7 +259,7 @@ figcaption {
     & .figure-title {
         margin: 0.3em 0;
         color: var(--text-color);
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
         font-weight: bold;
     }
 }
@@ -278,7 +282,7 @@ figcaption {
     padding: .5em 1em;
     background-color: white;
     border: 1px solid var(--text-color);
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
 
     &:focus {
         left: 1em;
@@ -317,7 +321,7 @@ header nav li {
 header nav a {
     color: var(--text-color);
     padding: .25em .63em;
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
     font-size: 1.2em;
     display: block;
 }
@@ -391,7 +395,7 @@ header nav li:hover {
 .myname a {
     color: black;
     text-decoration: none;
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     font-style: italic;
     font-weight: bold;
 }
@@ -459,7 +463,7 @@ hr.delimiter {
 
     & a {
         color: var(--heading-gray);
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
     }
 }
 
@@ -474,7 +478,7 @@ hr.delimiter {
 }
 
 em.taxonomy-emph {
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
     font-style: oblique;
 }
 
@@ -521,7 +525,7 @@ em.taxonomy-emph {
 
 .pagination {
     list-style-type: none;
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
     display: flex;
     justify-content: center;
     margin: 1em;
@@ -585,7 +589,7 @@ em.taxonomy-emph {
     }
 
     & ul, & ol {
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
         margin-top: 0;
     }
     & li {
@@ -598,14 +602,14 @@ em.taxonomy-emph {
     margin: 0 0 1em 0;
 
     & .what {
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
         text-align: left;
         font-size: 1.0em;
         color: var(--text-color);
     }
 
     & .resume-entry-data {
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
         text-align: left;
         font-size: 0.8em;
         color: var(--very-light-text);
@@ -620,7 +624,7 @@ em.taxonomy-emph {
     }
 
     & p, & ul, & ol, & li {
-        font-family: FreeSerif, serif;
+        font-family: var(--serif-font);
         color: var(--light-text);
         text-align: left;
         font-size: 0.9em;
@@ -628,7 +632,7 @@ em.taxonomy-emph {
 }
 
 .resume-subcategory {
-    font-family: FreeSans, sans-serif;
+    font-family: var(--sans-font);
     font-weight: normal;
     color: var(--light-text);
     margin: 0;
@@ -673,7 +677,7 @@ em.taxonomy-emph {
                 white-space: nowrap;
                 color: #3f444d;
                 font-size: 1em;
-                font-family: FreeSans, sans-serif;
+                font-family: var(--sans-font);
 
                 & .icon {
                     font-size: 2em;
@@ -709,7 +713,7 @@ em.taxonomy-emph {
 
 
     & a {
-        font-family: FreeSans, sans-serif;
+        font-family: var(--sans-font);
         font-weight: bold;
         font-size: 1em;
         color: var(--contactlinks-text-color);
@@ -749,13 +753,13 @@ em.taxonomy-emph {
 /* General */
 
 blockquote {
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     font-size: .9em;
     color: var(--text-color);
 }
 
 cite {
-    font-family: FreeSerif, serif;
+    font-family: var(--serif-font);
     font-style: italic;
 }
 
