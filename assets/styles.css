@@ -62,6 +62,10 @@ body {
     font-size: calc(var(--base-font-size) * 1.1);
     line-height: calc(var(--base-line-height) * 1.1);
     font-family: FreeSerif, serif;
+    /* Lets #content grow, so that the footer is at the bottom of the
+       window on a page shorter than it */
+    display: flex;
+    flex-direction: column;
 
     @media (min-width: 64em) {
         font-size: calc(var(--base-font-size) * 1.2);
@@ -79,6 +83,10 @@ body {
     @media (min-width: 160em) {
         font-size: calc(var(--base-font-size) * 1.6);
     }
+}
+
+#content {
+    flex-grow: 1;
 }
 
 /*largest screens*/
@@ -912,14 +920,10 @@ cite {
 }
 
 footer {
-    position: fixed;
-    width: 100vw;
     color: #444;
     font-size: .8em;
     padding-left: 1em;
     padding-top: .2em;
     padding-bottom: .1em;
-    bottom: 0;
-    left: 0;
     background-color: #f7f7f7;
 }
