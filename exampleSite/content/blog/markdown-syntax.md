@@ -135,6 +135,14 @@ html
 1. First Sub-item
 2. Second Sub-item
 
+#### Definition list
+
+Serif
+: A typeface with small strokes at the ends of its letters.
+
+Sans-serif
+: A typeface without them.
+
 ## Other Elements — `abbr`, `sub`, `sup`, `kbd`, `mark`
 
 <abbr title="Graphics Interchange Format">GIF</abbr> is a bitmap image format.
